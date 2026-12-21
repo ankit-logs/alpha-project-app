@@ -8,14 +8,14 @@ pipeline {
 
     environment {
         TF_DIR = 'infrastructure/frontend'
-        AWS_DEFAULT_REGION = 'us-east-1'
+        AWS_DEFAULT_REGION = 'ap-southeast-2'
     }
 
     stages {
 
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/Sourabhf4/cdec-alpha-app.git', branch: 'main'
+                git url: 'https://github.com/ankit-logs/alpha-project-app.git', branch: 'main'
             }
         }
 
