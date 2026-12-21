@@ -34,7 +34,7 @@ additional_tags = {
 
 # ALB Ingress
 enable_alb_ingress = true
-ingress_host       = "api.duffer.sbs"
+ingress_host       = "api.cloudpilot.sbs"
 alb_name           = "cdec-alpha-alb"
 
 # CloudFront certificate
