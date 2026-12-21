@@ -1,5 +1,5 @@
 variable "aws_region" {
-  description = "AWS region for S3 and regional resources. ACM for CloudFront must be in us-east-1."
+  description = "AWS region for S3 and regional resources. ACM for CloudFront must be in ap-southeast-2."
   type        = string
   default     = "ap-southeast-2"
 }
