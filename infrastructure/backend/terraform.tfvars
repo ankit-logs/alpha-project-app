@@ -1,6 +1,6 @@
 # Copy to terraform.tfvars. Do not commit terraform.tfvars.
 
-aws_region   = "us-east-1"
+aws_region   = "ap-southeast-2"
 environment  = "dev"
 project_name = "cdec-alpha"
 cluster_name = "cdec-eks-dev"
@@ -35,5 +35,5 @@ additional_tags = {
 # ALB Ingress — AWS Load Balancer Controller + API ingress
 enable_alb_ingress  = true
 ingress_host        = "api.duffer.sbs"
-acm_certificate_arn = "arn:aws:acm:us-east-1:205080701526:certificate/badadad9-2eae-4f83-82dc-ffc9fb0cf15b"
+acm_certificate_arn = "arn:aws:acm:ap-southeast-2:324673386079:certificate/6aededc3-52d5-4ddd-b5d3-f6f0a665b62a"
 alb_name            = "cdec-alpha-alb"
