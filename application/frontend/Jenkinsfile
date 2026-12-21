@@ -14,41 +14,41 @@ pipeline {
     parameters {
         string(
             name: 'S3_BUCKET',
-            defaultValue: 'cdec-alpha-terraform-state-pb0608-dev-frontend', 
+            defaultValue: 'cdec-alpha-terraform-state-pb060-dev-frontend', 
             description: 'S3 bucket name for the frontend (e.g. cdec-frontend-dev-frontend)'
         )
         string(
             name: 'CLOUDFRONT_DISTRIBUTION_ID',
-            defaultValue: 'E2FMWBU4S9OD8J',
+            defaultValue: 'E2MPRWHGMWFT02',
             description: 'CloudFront distribution ID (e.g. E1234567890ABC)'
         )
         string(
             name: 'VITE_AUTH_API',
-            defaultValue: 'https://api.duffer.sbs/api/auth',
+            defaultValue: 'https://api.cloudpilot.sbs/api/auth',
             description: 'Auth API URL baked into the build'
         )
         string(
             name: 'VITE_COURSE_API',
-            defaultValue: 'https://api.duffer.sbs/api/courses',
+            defaultValue: 'https://api.cloudpilot.sbs/api/courses',
             description: 'Course API URL baked into the build'
         )
         string(
             name: 'VITE_ENROLL_API',
-            defaultValue: 'https://api.duffer.sbs/api/enroll',
+            defaultValue: 'https://api.cloudpilot.sbs/api/enroll',
             description: 'Enrollment API URL baked into the build'
         )
     }
 
     environment {
         APP_DIR = 'application/frontend'
-        AWS_DEFAULT_REGION = 'us-east-1'
+        AWS_DEFAULT_REGION = 'ap-southeast-2'
     }
 
     stages {
 
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/Sourabhf4/cdec-alpha-app.git', branch: 'main'
+                git url: 'https://github.com/ankit-logs/alpha-project-app.git', branch: 'main'
             }
         }
 
