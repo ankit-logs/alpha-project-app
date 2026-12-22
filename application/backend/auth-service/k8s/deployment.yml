@@ -35,7 +35,7 @@ spec:
               value: "true"
 
             - name: MONGO_URI
-              value: "mongodb+srv://mongodbuser:YOUR_ACTUAL_PASSWORD@alpha-db.8vwyvfy.mongodb.net/cb_auth?retryWrites=true&w=majority&appName=cdec-dev"
+              value: "mongodb+srv://mongodbuser:databaseuser@alpha-db.8vwyvfy.mongodb.net/cb_auth?retryWrites=true&w=majority&appName=cdec-dev"
 
           ports:
             - containerPort: 8081
