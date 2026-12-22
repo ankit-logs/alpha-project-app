@@ -22,9 +22,9 @@ spec:
             - containerPort: 8083
           env:
             - name: MONGO_URI
-              value: "__MONGO_URI__"
+              value: "mongodb+srv://mogodbuser:databaseuser@alpha-db.8vwyvfy.mongodb.net/cb_auth?retryWrites=true&w=majority&appName=cdec-dev"
             - name: JWT_SECRET
-              value: "__JWT_SECRET__"
+              value: "RCJiYzFFMVTQkIA/1iPz4Qv3STlq4jcdq2PIIk7cqNL/iridrecokL+YEoo5j5SK/DHAsj4jniNsIF+L+3A+qw=="
           resources:
             requests:
               memory: 256Mi
