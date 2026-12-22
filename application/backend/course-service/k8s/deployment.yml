@@ -20,6 +20,9 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 8082
+          env:
+            - name: JWT_SECRET
+               value: "RCJiYzFFMVTQkIA/1iPz4Qv3STlq4jcdq2PIIk7cqNL/iridrecokL+YEoo5j5SK/DHAsj4jniNsIF+L+3A+qw=="
           resources:
             requests:
               memory: 256Mi
