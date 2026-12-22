@@ -7,11 +7,14 @@ metadata:
     tags.datadoghq.com/env: dev
     tags.datadoghq.com/service: auth-service
     tags.datadoghq.com/version: 1.0.0
+
 spec:
   replicas: 2
+
   selector:
     matchLabels:
       app: auth-service
+
   template:
     metadata:
       labels:
@@ -20,16 +23,23 @@ spec:
         tags.datadoghq.com/service: auth-service
         tags.datadoghq.com/version: 1.0.0
         admission.datadoghq.com/enabled: "true"
+
     spec:
       containers:
         - name: auth-service
           image: 324673386079.dkr.ecr.ap-southeast-2.amazonaws.com/alpha/auth:latest
           imagePullPolicy: Always
+
           env:
             - name: DD_LOGS_INJECTION
               value: "true"
+
+            - name: MONGO_URI
+              value: "mongodb+srv://mongodbuser:YOUR_ACTUAL_PASSWORD@alpha-db.8vwyvfy.mongodb.net/cb_auth?retryWrites=true&w=majority&appName=cdec-dev"
+
           ports:
             - containerPort: 8081
+
           resources:
             requests:
               memory: 256Mi
@@ -37,6 +47,7 @@ spec:
             limits:
               memory: 512Mi
               cpu: 500m
+
 ---
 apiVersion: v1
 kind: Service
@@ -44,10 +55,13 @@ metadata:
   name: auth-service
   labels:
     app: auth-service
+
 spec:
   type: ClusterIP
+
   selector:
     app: auth-service
+
   ports:
     - port: 8081
       targetPort: 8081
