@@ -72,8 +72,8 @@ pipeline {
                             aws eks update-kubeconfig --region ${EKS_REGION} --name ${EKS_CLUSTER}
 
                             kubectl apply -f k8s/deployment.yml -n default
-                            kubectl rollout restart deployment/enrollment -n default
-                            kubectl rollout status deployment/enrollment -n default --timeout=300s
+                            kubectl rollout restart deployment/enrollment-service -n default
+                            kubectl rollout status deployment/enrollment-service -n default --timeout=300s
                         '''
                     }
                 }
